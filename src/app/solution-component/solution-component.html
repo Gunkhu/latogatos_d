@@ -1,1 +1,24 @@
-<p>solution-component works!</p>
+<h2>Települések Táblázat</h2>
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>Név</th>
+      <th>Megye</th>
+      <th>Terület (km²)</th>
+      <th>Népesség (fő)</th>
+      <th>Népsűrűség (fő/km²)</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (telepules of telepulesek; track telepules.nev) {
+      <tr>
+        <td>{{ telepules.nev }}</td>
+        <td>{{ telepules.megye }}</td>
+        <td>{{ telepules.terulet }}</td>
+        <td>{{ telepules.nepesseg }}</td>
+        <td>{{ telepules.nepsuruseg }}</td>
+      </tr>
+    }
+  </tbody>
+</table>
