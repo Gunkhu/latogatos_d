@@ -1,3 +1,12 @@
+/*
+* File: solution-component.ts
+* Author: Csorba Péter
+* Copyright: 2026, Csorba Péter
+* Group: Szoft II/N
+* Date: 2026-12-07
+* Github: https://github.com/Gunkhu
+* Licenc: MIT
+*/
 import { Component } from '@angular/core';
 
 @Component({
